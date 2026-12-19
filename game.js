@@ -56,7 +56,7 @@ function launchFirework(){
 // ---- Fotos de cumpleaños que asoman en el fondo de vez en cuando (edita textos/orden aquí) ----
 const FOTOS = [
   ['f1','¡Te amamos!'], ['f2','Feliz cumpleaños Catalina'], ['f3','¡Te amamos!'], ['f4','Feliz cumpleaños Javi'],
-  ['f5','¡Te amamos!'], ['f6','Feliz cumpleaños Javi'], ['f7','¡Te amamos!'], ['f8','Feliz cumpleaños Catalina'], ['f9','¡Te amamos!'],
+  ['f5','¡Te amamos!'], ['f6','Feliz cumpleaños Javi'], ['f7','¡Te amamos!'], ['f8','Feliz cumpleaños Catalina'], ['f9','¡Te amamos!'], ['mama','¡Te amo mamá!'],
 ].map(([n,t]) => { const im = new Image(); im.src = `img/fotos/${n}.jpg`; return { im, t }; });
 let fotoI = 0, fotoT0 = 8, FOTO_DUR = 4.2, FOTO_GAP = 11;
 function drawFotos(){
